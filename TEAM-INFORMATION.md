@@ -1,6 +1,6 @@
 Welcome to the avl wiki!
 # GROUP NAME
-### BAICH DY
+### HUG FOR BUGS
 ## TEAM LEAD
 ### BSEF20A029 ABDULWAHAB 
 ## GROUP MEMBER
